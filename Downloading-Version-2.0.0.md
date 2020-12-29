@@ -8,7 +8,6 @@ You'll need some dependencies to get this running properly. In order to install 
 
 1) Just paste ```/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"``` into a new terminal window and wait for it to finish, then move on to the next step.
 
-2) Paste ```brew install flac; brew install libogg; brew install libpng; brew install libsamplerate; brew install SDL2; brew install sdl_net; brew install sdl2_mixer; brew install sdl2_net; brew install libvorbis; brew install libvorbisfile; brew install ffmpeg;``` into Terminal to install every dependency.
-
+2) Paste ```brew install flac; brew install libogg; brew install libpng; brew install libsamplerate; brew install SDL2; brew install sdl_net; brew install sdl2_mixer; brew install sdl2_net; brew install libvorbis; brew install libvorbisfile; brew install ffmpeg;``` into Terminal to install every dependency. Wait for it to install everything and you should be good to go! 
 Thats it! Happy gibbing!
 
